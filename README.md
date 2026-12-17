@@ -14,7 +14,6 @@
 
 ## 📌 About Me
 
-- 👤 **Name**: Ilham Pratama Hambali
 - 💻 **Role**: Data Scientist & Data Analyst
 - 🧠 **Focus**: Data Analysis, Machine Learning, Deep Learning, & NLP
 - 🎯 **Current Objective**: Turning complex datasets into business intelligence & scalable ML solutions
